@@ -1,16 +1,6 @@
-Master version
-
-
-added this line from feature
-
-
-added this line from master
-
-added this line from feature2
-
-
-
-
 added this line from github 
 next will pull this from local repo 
+
+adding this line from local repo
+will push after commiting to remote repo
 
