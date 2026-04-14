@@ -1,8 +1,3 @@
-added this line from github 
-next will pull this from local repo 
+version 1
 
-
-adding this line from local repo
-will push after commiting to remote repo
-
-
+hello from github
