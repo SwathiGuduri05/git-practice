@@ -2,3 +2,5 @@ Master version
 
 
 added this line from feature
+
+added this line from feature2
