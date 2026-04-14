@@ -5,12 +5,12 @@ added this line from feature
 
 
 added this line from master
-<<<<<<< HEAD
+
 added this line from feature2
 
-version 1
-=======
+
+
 
 added this line from github 
 next will pull this from local repo 
->>>>>>> dec92596e3a280ed2f536cea2e47c83ab565a41f
+
